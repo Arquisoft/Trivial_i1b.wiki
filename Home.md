@@ -14,3 +14,4 @@
 * [26 mar 2015](https://github.com/Arquisoft/Trivial_i1b/wiki/Meeting-26-03-2015)
 * [01 apr 2015](https://github.com/Arquisoft/Trivial_i1b/wiki/Meeting-01-04-2015)
 * [09 apr 2015](https://github.com/Arquisoft/Trivial_i1b/wiki/Meeting-09-04-2015)
+* [07 may 2015](https://github.com/Arquisoft/Trivial_i1b/wiki/Meeting-07-05-2015)
